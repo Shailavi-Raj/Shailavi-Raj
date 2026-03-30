@@ -73,5 +73,5 @@
 
 ## 📫 Let's Connect
 
-* LinkedIn: https://linkedin.com/in/your-profile
-* Email: [your-email@example.com](mailto:your-email@example.com)
+* LinkedIn: https://www.linkedin.com/in/shailavi-r-96a542212/
+* Email: [shailavirajpihu@gmail.com](mailto:shailavirajpihu@gmail.com)
